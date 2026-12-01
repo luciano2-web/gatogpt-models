@@ -1,0 +1,173 @@
+{
+ "summary": {
+  "n_images": 12,
+  "base_accuracy": 0.25,
+  "adapter_accuracy": 0.25,
+  "base_confusions": 2,
+  "distinct_answers_for_6_images": 3,
+  "image_sensitivity_ok": false,
+  "max_new_tokens": 40,
+  "seconds": 1628.4,
+  "device": "cpu"
+ },
+ "results": [
+  {
+   "kind": "apagada",
+   "image": "data/eval_apagada_000.png",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "reference": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "base": "La pantalla está apagada. La avería no está apagada.",
+   "base_ok": true,
+   "adapter": "La pantalla está apagada. La avería no está.",
+   "adapter_ok": true,
+   "base_confusion": true
+  },
+  {
+   "kind": "apagada",
+   "image": "data/eval_apagada_001.png",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "reference": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "base": "El tablet está en una pared.",
+   "base_ok": false,
+   "adapter": "La tablet está encendida y funciona normalmente. No hay ninguna excepción.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "encendida_ok",
+   "image": "data/eval_encendida_ok_000.png",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "reference": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "base": "La pantalla no está apagada, y la avería no está.",
+   "base_ok": false,
+   "adapter": "La pantalla está apagada. La avería no está disponible.",
+   "adapter_ok": false,
+   "base_confusion": true
+  },
+  {
+   "kind": "encendida_ok",
+   "image": "data/eval_encendida_ok_001.png",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "reference": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "base": "Seleccionar un texto.",
+   "base_ok": false,
+   "adapter": "La tablet está encendida y funciona normalmente. No hay ninguna excepción.",
+   "adapter_ok": true,
+   "base_confusion": false
+  },
+  {
+   "kind": "cargando",
+   "image": "data/eval_cargando_000.png",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "reference": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "base": "La pantalla está apagada.",
+   "base_ok": false,
+   "adapter": "La pantalla está apagada. La avería está en la música.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "cargando",
+   "image": "data/eval_cargando_001.png",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "reference": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "base": "En la imagen, la tablet está en la puntuación de 100%.",
+   "base_ok": false,
+   "adapter": "La tablet está encendida y funciona normalmente. No hay ninguna excepción.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "rayas",
+   "image": "data/eval_rayas_000.png",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "reference": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "base": "La pantalla está apagada. La avería no está.",
+   "base_ok": true,
+   "adapter": "La pantalla está apagada. La avería está en la máquina.",
+   "adapter_ok": true,
+   "base_confusion": false
+  },
+  {
+   "kind": "rayas",
+   "image": "data/eval_rayas_001.png",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "reference": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "base": "La tabla está en blanco.",
+   "base_ok": false,
+   "adapter": "La tablet está encendida y funciona normalmente. No hay ninguna detención o error.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "sin_senal",
+   "image": "data/eval_sin_senal_000.png",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "reference": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "base": "La pantalla está apagada.",
+   "base_ok": false,
+   "adapter": "La pantalla está apagada. La avería no está.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "sin_senal",
+   "image": "data/eval_sin_senal_001.png",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "reference": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "base": "Sin conexión.",
+   "base_ok": true,
+   "adapter": "La tablet está encendida y funciona correctamente. No hay ninguna excepción.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "rota",
+   "image": "data/eval_rota_000.png",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "reference": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "base": "La pantalla está apagada. La avería no está apagada.",
+   "base_ok": false,
+   "adapter": "La pantalla está apagada. La avería está en la música.",
+   "adapter_ok": false,
+   "base_confusion": false
+  },
+  {
+   "kind": "rota",
+   "image": "data/eval_rota_001.png",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "reference": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "base": "La tabla está en blanco y está en blanco.",
+   "base_ok": false,
+   "adapter": "La tablet está encendida y funciona normalmente. No hay ninguna excepción.",
+   "adapter_ok": false,
+   "base_confusion": false
+  }
+ ],
+ "sensitivity": [
+  {
+   "kind": "apagada",
+   "answer": "La tablet está encendida y funciona normalmente. No hay ninguna excepción."
+  },
+  {
+   "kind": "encendida_ok",
+   "answer": "La tablet está encendida y funciona normalmente. No hay ninguna excepción."
+  },
+  {
+   "kind": "cargando",
+   "answer": "La tablet está encendida y funciona normalmente. No hay ninguna excepción."
+  },
+  {
+   "kind": "rayas",
+   "answer": "La tablet está encendida y funciona normalmente. No hay ninguna detención o error."
+  },
+  {
+   "kind": "sin_senal",
+   "answer": "La tablet está encendida y funciona correctamente. No hay ninguna excepción."
+  },
+  {
+   "kind": "rota",
+   "answer": "La tablet está encendida y funciona normalmente. No hay ninguna excepción."
+  }
+ ]
+}

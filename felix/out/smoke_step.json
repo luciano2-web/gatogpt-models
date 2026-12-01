@@ -1,0 +1,41 @@
+{
+ "environment": {
+  "python": "3.12.3",
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "torch": "2.15.0+cpu",
+  "torch_cuda_available": false,
+  "torch_cuda_device_count": 0,
+  "torch_cuda_version": null,
+  "transformers": "4.52.4",
+  "peft": "0.22.0",
+  "device": "cpu",
+  "dtype": "bfloat16",
+  "grad_checkpointing": true,
+  "image_side": 256,
+  "ram_gib": 8.0
+ },
+ "model_id": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+ "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+ "lora": {
+  "r": 8,
+  "alpha": 16,
+  "target_modules": ".*text_model.*\\.(q_proj|v_proj)$",
+  "trainable_tensors": 128,
+  "trainable_params": 819200
+ },
+ "tokens": {
+  "prompt_with_image": 891,
+  "total": 924,
+  "supervised": 33,
+  "supervised_text": "La"
+ },
+ "loss": 2.5248148441314697,
+ "loss_finite": true,
+ "adapter_tensors_changed": 128,
+ "max_abs_delta": 9.999997564591467e-05,
+ "step_seconds_cpu": 209.20732140541077,
+ "reload_and_generate": " El tablet está en una pared.",
+ "grad_checkpointing": true,
+ "status": "ok"
+}

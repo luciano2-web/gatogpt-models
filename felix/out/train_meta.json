@@ -1,0 +1,24 @@
+{
+ "base_model": "HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+ "base_revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+ "local_model_path": "/tmp/model",
+ "lora": {
+  "r": 16,
+  "alpha": 32,
+  "target_modules": ".*text_model.*\\.(q_proj|k_proj|v_proj|o_proj)$",
+  "trainable_tensors": 256,
+  "trainable_params": 3276800
+ },
+ "steps": 48,
+ "img_side": 0,
+ "image_longest_edge": 0,
+ "attn_implementation": "sdpa",
+ "lr": 0.0002,
+ "device": "cpu",
+ "dtype": "bfloat16",
+ "grad_checkpointing": false,
+ "train_examples": 96,
+ "data": "sintética (PIL, generada por felix/make_data.py); ver ficha.md",
+ "total_train_seconds": 4428.6,
+ "finished_at": "2026-12-01T03:54:00Z"
+}

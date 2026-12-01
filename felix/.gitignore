@@ -1,0 +1,6 @@
+out/ckpt.pt
+out/adapter_smoke/
+out/train_error.txt
+out/smoke_step_error.txt
+__pycache__/
+*.pyc

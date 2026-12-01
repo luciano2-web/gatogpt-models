@@ -17,3 +17,9 @@ Modelos de IA ligeros para el proyecto Félix/GatoGPT, entrenados desde cero con
 - [ ] Entrenar modelo base (tablet).
 - [ ] Quantizar para ESP32 (int8).
 - [ ] Publicar en Ollama / Hugging Face.
+
+## Adaptador LoRA multimodal (Félix)
+- Código, datos sintéticos y métricas: [`felix/`](felix/).
+- Pesos del adaptador LoRA (SmolVLM2-500M, Apache-2.0): https://huggingface.co/Luciano-felix26/felix-smolvlm2-500m-lora
+- Estado: entrenado en CPU (48 pasos) y evaluado; todavía **no** es fiable con fotos reales
+  ni está convertido a GGUF para la tablet. Ver [`felix/ficha.md`](felix/ficha.md).

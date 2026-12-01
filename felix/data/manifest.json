@@ -1,0 +1,966 @@
+{
+ "train": [
+  {
+   "image": "data/apagada_000.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_001.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_002.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_003.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_004.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_005.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_006.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_007.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_008.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_009.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_010.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_011.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_012.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_013.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_014.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/apagada_015.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_000.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_001.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_002.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_003.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_004.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_005.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_006.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_007.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_008.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_009.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_010.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_011.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_012.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_013.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_014.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/encendida_ok_015.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_000.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_001.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_002.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_003.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_004.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_005.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_006.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_007.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_008.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_009.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_010.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_011.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_012.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_013.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_014.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/cargando_015.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_000.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_001.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_002.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_003.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_004.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_005.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_006.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_007.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_008.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_009.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_010.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_011.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_012.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_013.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_014.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/rayas_015.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_000.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_001.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_002.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_003.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_004.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_005.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_006.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_007.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_008.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_009.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_010.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_011.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_012.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_013.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_014.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/sin_senal_015.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_000.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_001.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_002.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_003.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_004.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_005.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_006.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_007.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_008.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_009.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_010.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_011.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_012.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_013.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_014.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  },
+  {
+   "image": "data/rota_015.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "train"
+  }
+ ],
+ "eval": [
+  {
+   "image": "data/eval_apagada_000.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_apagada_001.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_apagada_002.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_apagada_003.png",
+   "kind": "apagada",
+   "desc": "pantalla negra, sin LED, sin reflejos",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla está apagada. Enciende la tablet con el botón de encendido y espera unos segundos.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_encendida_ok_000.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_encendida_ok_001.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_encendida_ok_002.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_encendida_ok_003.png",
+   "kind": "encendida_ok",
+   "desc": "pantalla con interfaz normal, LED verde",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está encendida y funciona con normalidad. No hay ninguna avería.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_cargando_000.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_cargando_001.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_cargando_002.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_cargando_003.png",
+   "kind": "cargando",
+   "desc": "pantalla con icono de batería, LED naranja",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La tablet está cargando. El LED naranja indica que la batería se está cargando.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rayas_000.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rayas_001.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rayas_002.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rayas_003.png",
+   "kind": "rayas",
+   "desc": "pantalla con líneas verticales de colores",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "Se ven líneas sobre la pantalla: parece un fallo del panel o del conector. Es una avería, no una pantalla apagada.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_sin_senal_000.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_sin_senal_001.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_sin_senal_002.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_sin_senal_003.png",
+   "kind": "sin_senal",
+   "desc": "pantalla con mensaje de error",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "La pantalla enciende y muestra un mensaje de error. El panel funciona; el problema es de software o de conexión.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rota_000.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rota_001.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Qué le pasa a la tablet en la imagen? Responde en una frase.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rota_002.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "Mira la foto de la tablet y dime qué estado tiene.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "eval"
+  },
+  {
+   "image": "data/eval_rota_003.png",
+   "kind": "rota",
+   "desc": "cristal agrietado sobre pantalla encendida",
+   "question": "¿Está apagada la pantalla o hay una avería? Justifica brevemente.",
+   "answer": "El cristal está agrietado. La pantalla enciende, pero el táctil puede fallar: hace falta cambiar el cristal.",
+   "split": "eval"
+  }
+ ]
+}
